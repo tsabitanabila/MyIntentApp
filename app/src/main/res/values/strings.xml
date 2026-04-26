@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">MyIntentApp</string>
+    <string name="move_activity">Pindah Activity</string>
+    <string name="move_with_result">Pindah Activity untuk Result</string>
+    <string name="result_from_activity">Hasil dari Activity</string>
+    <string name="choose_number">Pilih Tim Sepak Bola Kesukaanmu:</string>
+    <string name="Barcelona">Barcelona</string>
+    <string name="arsenal">Arsenal</string>
+    <string name="AC_Milan">AC Milan</string>
+    <string name="Napoli">Napoli</string>
+    <string name="choose">Pilih</string>
+</resources>

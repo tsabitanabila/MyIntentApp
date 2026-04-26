@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="@string/choose_number" />
+
+    <RadioGroup
+        android:id="@+id/rg_club"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rb_barcelona"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:drawableStart="@drawable/ic_logo_barcelona"
+            android:drawablePadding="8dp"
+            android:text="@string/Barcelona" />
+
+        <RadioButton
+            android:id="@+id/rb_arsenal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:drawableStart="@drawable/ic_logo_arsenal"
+            android:drawablePadding="8dp"
+            android:text="@string/arsenal" />
+
+        <RadioButton
+            android:id="@+id/rb_ac_milan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:drawableStart="@drawable/ic_logo_ac_milan"
+            android:drawablePadding="8dp"
+            android:text="@string/AC_Milan" />
+
+        <RadioButton
+            android:id="@+id/rb_napoli"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:drawableStart="@drawable/ic_logo_napoli"
+            android:drawablePadding="8dp"
+            android:text="@string/Napoli" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btn_choose"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/choose" />
+</LinearLayout>
